@@ -40,10 +40,10 @@ Data may only be disclosed if required by law.
 
 ## 5. User Rights
 You may request the deletion of your stored data by contacting us at:  
-📧 **[ton-email@exemple.com]**  
+📧 **[wanyzik60@gmail.com]**  
 
 ---
 
 ## 6. Contact
 For any questions about this Privacy Policy, please contact us:  
-- Email: wanyzik60@gmail.com 
+- Email: **[wanyzik60@gmail.com]** 
